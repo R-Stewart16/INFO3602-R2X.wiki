@@ -25,7 +25,7 @@ The custom queries used on our website were:
 
 
 ### User Roles-
- The main users involved in our website are .
+ We decided to add two new users involved in our website, which are Hairdressing Advisor and Blog Editor. These roles are required so that someone can manage the blog post holistically.
 
 ### Live Search-
 
