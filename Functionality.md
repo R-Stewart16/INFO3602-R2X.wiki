@@ -1,6 +1,6 @@
 ## Custom Queries-
 The custom queries used on our website were:
-*This custom query is to show pasts users and their testimonials on our services and in general, our website and is presented on the homepage.
+* This custom query is to show pasts users and their testimonials on our services and in general, our website and is presented on the homepage.
 
 <?php
  $args = array( 'post_type' => 'testimonials' );
