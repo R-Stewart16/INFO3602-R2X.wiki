@@ -11,7 +11,7 @@ The custom queries used on our website were:
 ### Live Search-
 
 ### Breadcrumbing-
-This was used on our page banner so that once a user is on a child page, they can nevigate back to their parent page
+This was used on our page banner so that once a user is on a child page, they can nevigate back to their parent page.
 <?php 
     $theParent = wp_get_post_parent_ID(get_the_ID());
      if($theParent){ ?>
