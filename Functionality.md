@@ -41,8 +41,8 @@ This was used on our page banner so that once a user is on a child page, they ca
       </div>
 <?php } ?>
 
-### Signup and Login Page- 
+### Signup and Login- 
 Users are able to create an account with us, once the user is an admin, they would have access to the admin dashboard if not, only the website they will have access to. 
 
-### Book an Appointment Page-
-A plugin was used to achieved its functionality since there was limited time for us to get any coding done for it
+### Booking an Appointment-
+A plugin was used to achieved its functionality since there was limited time for us to get any coding done for it.
