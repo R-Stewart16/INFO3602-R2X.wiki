@@ -10,7 +10,7 @@
 The following people were involved in the project's creation and implementation. The following is a list of their names:
 
 * Rebekah Stewart-(Project Lead)
-        > - Live Search 
+>         - Live Search 
 >         - Custom queries
 >         - Posts
 >         - Pages
@@ -24,7 +24,7 @@ The following people were involved in the project's creation and implementation.
 
 * Xern Mottley- 816019358
 
--Deployment of website
--Worked on posts
--Functionality for the booking
--Design the homepage
+> -Deployment of website
+> -Worked on posts
+> -Functionality for the booking
+> -Design the homepage
