@@ -1,4 +1,4 @@
-# Welcome to the INFO3602-R2X wiki!
+# Welcome to the INFO3602-R^2X wiki!
 
 Our team opted to make a website for a barbershop and salon for this project. Barbershops and salons may be found all over the country and cater to a wide range of customers. These places are in business districts, such as cities and towns.
 
