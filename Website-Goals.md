@@ -1,6 +1,11 @@
 ### Intended audience
+* Males and Females between the ages of 13-45 
 
-### Purpose of website
+* Middle to upper-class individuals
+
+
+
+### Purpose of the website
 
 * To advertise our offerings at our barbershop and salon
 
