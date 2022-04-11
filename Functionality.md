@@ -11,13 +11,13 @@ The custom queries used on our website were:
       <?php endwhile; ?>
 
 * This custom query deals with all related services past customers experienced with R^2X.
-<?php 
+
+             <?php 
              $relatedServices = get_field('related_services');// array of post objects
               if($relatedservices){
               echo '<h2 class="headline headline--medium">Related Services</h2>';
               foreach($relatedServices as $service){ //for each a post object
-              ?>
-                            
+              ?>          
              <h3><a href="<?php echo get_the_permalink($service);?>">
              <?php echo get_the_post_thumbnail($service);?>
              <?php echo get_the_title($service);?>
