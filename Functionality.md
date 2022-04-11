@@ -1,4 +1,4 @@
-### Custom Queries-
+## Custom Queries-
 The custom queries used on our website were:
 *This custom query is to show pasts users and their testimonials on our services and in general, our website and is presented on the homepage.
 
@@ -24,12 +24,12 @@ The custom queries used on our website were:
 
 
 
-### User Roles-
+## User Roles-
  We decided to add two new users involved in our website, which are Hairdressing Advisor and Blog Editor. These roles are required so that someone can manage the blog post holistically.
 
-### Live Search-
+## Live Search-
 
-### Breadcrumbing-
+## Breadcrumbing-
 This was used on our page banner so that once a user is on a child page, they can nevigate back to their parent page.
 <?php 
     $theParent = wp_get_post_parent_ID(get_the_ID());
@@ -41,8 +41,8 @@ This was used on our page banner so that once a user is on a child page, they ca
       </div>
 <?php } ?>
 
-### Signup and Login- 
+## Signup and Login- 
 Users are able to create an account with us, once the user is an admin, they would have access to the admin dashboard if not, only the website they will have access to. 
 
-### Booking an Appointment-
+## Booking an Appointment-
 A plugin was used to achieved its functionality since there was limited time for us to get any coding done for it.
