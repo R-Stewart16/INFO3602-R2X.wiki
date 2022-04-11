@@ -1,5 +1,5 @@
 ### Theme:
- https://wordpress.org/themes/vw-hair-salon/
+VW Hair Salon
 
 ### Popularity:
 ![image](https://user-images.githubusercontent.com/59191843/162659798-1631c043-520e-4933-85a9-9cbcc004bb19.png)
