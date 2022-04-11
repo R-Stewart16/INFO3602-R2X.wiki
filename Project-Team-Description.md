@@ -17,14 +17,14 @@ The following people were involved in the project's creation and implementation.
 >         - Custom post types
 
 * Rajiv Lakhan- 813117407
-> -Login and Signup
-> -Customization of pages
-> -Security features
-> -Users roles and responsibilities 
+>         -Login and Signup
+>         -Customization of pages
+>         -Security features
+>         -Users roles and responsibilities 
 
 * Xern Mottley- 816019358
 
-> -Deployment of website
-> -Worked on posts
-> -Functionality for the booking
-> -Design the homepage
+>         -Deployment of website
+>         -Worked on posts
+>         -Functionality for the booking
+>         -Design the homepage
