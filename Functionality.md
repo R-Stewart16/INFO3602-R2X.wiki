@@ -1,9 +1,25 @@
 ### Custom Queries-
 The custom queries used on our website were:
-1. 
-2. 
-3. 
-4.
+*This custom query is to show pasts users and their testimonials on our services and in general, our website and is presented on the homepage.
+ $args = array( 'post_type' => 'testimonials' );
+     $loop = new WP_Query( $args );
+      while ( $loop->have_posts() ) : $loop->the_post();
+        <h3><?php the_title(); ?></h3>
+           <?php the_content(); ?>
+      <?php endwhile; ?>
+
+* This custom query deals with all related services past customers experienced with R^2X.
+<?php 
+             $relatedServices = get_field('related_services');// array of post objects
+              if($relatedservices){
+              echo '<h2 class="headline headline--medium">Related Services</h2>';
+              foreach($relatedServices as $service){ //for each a post object
+              ?>
+                            
+             <h3><a href="<?php echo get_the_permalink($service);?>">
+             <?php echo get_the_post_thumbnail($service);?>
+             <?php echo get_the_title($service);?>
+
 
 
 ### User Roles- The main users involved in our website are .
@@ -21,3 +37,8 @@ This was used on our page banner so that once a user is on a child page, they ca
       <span class="metabox__main"><?php echo the_title(); ?></span></p>
       </div>
 <?php } ?>
+
+### Signup and Login Page- Users are able to create an account with us, once the user is an admin, they would have access to the admin dashboard if not, only the website they will have access to. 
+
+### Book an Appointment Page-
+A plugin was used to achieved its functionality since there was limited time for us to get any coding done for it
