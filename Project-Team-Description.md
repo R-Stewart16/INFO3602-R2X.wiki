@@ -11,7 +11,7 @@ The following people were involved in the project's creation and implementation.
 
 * Rebekah Stewart (Project Lead)
 >         - Live Search 
->         - Custom queries
+>         - All custom queries
 >         - Posts
 >         - Pages
 >         - Custom post types
