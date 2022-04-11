@@ -10,11 +10,11 @@
 The following people were involved in the project's creation and implementation. The following is a list of their names:
 
 * Rebekah Stewart-(Project Lead)
-- Live Search 
--Custom queries
--Posts
-- Pages
-- Custom post types
+        - Live Search 
+        - Custom queries
+        - Posts
+        - Pages
+        - Custom post types
 
 * Rajiv Lakhan- 813117407
 -Login and Signup
