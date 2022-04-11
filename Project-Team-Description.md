@@ -1,10 +1,10 @@
 ###  Team members-
 * Rebekah Stewart 816013210
-> Live Search 
-> Custom queries
-> Posts
-> Pages
--Custom post types
+* * - Live Search 
+* * - Custom queries
+* * - Posts
+* * - Pages
+* * - Custom post types
 
 * Rajiv Lakhan 813117407
 * Xern Mottley 816019358
