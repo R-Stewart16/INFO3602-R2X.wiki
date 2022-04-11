@@ -14,6 +14,8 @@ The sitemap of our website is shown below:
 ### Page templates
 * Home
 * About Us
+* Our Team
+* R^2X Policy
 * Testimonials (Custom post Type)
 * Services (Custom post Type)
 * Specials (Custom post Type)
