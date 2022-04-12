@@ -15,6 +15,8 @@ The following people were involved in the project's creation and implementation.
 >         - Posts
 >         - Pages
 >         - Custom post types
+>         - Custom css
+
 
 * Rajiv Lakhan
 >         -Login and Signup
