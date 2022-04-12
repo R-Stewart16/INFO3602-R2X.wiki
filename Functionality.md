@@ -28,6 +28,7 @@ The custom queries used on our website were:
  We decided to add two new users involved in our website, which are Hairdressing Advisor and Blog Editor. These roles are required so that someone can manage the blog post holistically.
 
 ## Live Search-
+ A Live search was implemented on the navigation bar of our website so wherever a user is on the site, they can search up any information they would like to query on. This was done by using jQuery that accessed WordPress JSON data and several JavaScript files to get the search to be functional. Once there is a match on our website, it will be rendered on the html page. Although it does not conform to the chosen website like we wanted it to, it still does what it is required to do, render results based on user queries. 
 
 ## Breadcrumbing-
 This was used on our page banner so that once a user is on a child page, they can nevigate back to their parent page.
